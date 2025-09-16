@@ -1,0 +1,1 @@
+# Halozati.alkalmaz-sok
